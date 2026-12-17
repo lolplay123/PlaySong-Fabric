@@ -15,6 +15,4 @@
 
 /playsongclient back <分:秒[.ミリ秒]> [プレイヤー名] | 指定した秒数戻って再生する。
 
-/playsongclient pause [プレイヤー名] | 再生を一時停止する。
-
-/playsongclient resume [プレイヤー名] | 一時停止を解除する。
+/playsongclient playpause [プレイヤー名] | 再生している音楽を再生/一時停止する。
